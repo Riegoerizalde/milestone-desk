@@ -1,0 +1,131 @@
+{
+  "contract": "0x13c31201d0685dEF461146dc88cC01216eB0Ad33",
+  "deploy_tx": "0x469783fbab8965bc35c0ee2386f06cb6c63e2a55abfa5ca5f195aa847dd00b77",
+  "grantor": "0xB7F2F7375cE8205ff4b4460B97b81E87aca4C598",
+  "grantee_test": "0xE23D1cee6aD9E82BEA99E5450A1c02022E322158",
+  "txs": [
+    {
+      "fn": "create_program",
+      "tx": "0x49a09664ffc76e09844e3fcca1dbb922f10f7cd1cc551b22b1b7001b514b9747",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "fn": "add_milestone",
+      "tx": "0x165d4a7812f75cf8a5b3ed2279762796e42fc5901a57901316e4addf3dac6513",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "fn": "submit_evidence",
+      "tx": "0x19d611dafc8cee359aaa14d4bdbb33d5ef4dd7ee2eb9e1b3ba19b055afe59f08",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "fn": "review",
+      "tx": "0x24bd79981827225bd05c30cfc066a13202be6b6be94045d4c61a243ee9b27d93",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "fn": "submit_evidence",
+      "tx": "0xda0935d34a842ea19508bb7660eea3339d2efacd093887ad80dd2a71843d506a",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "fn": "review",
+      "tx": "0x3591df7a701c9012ecd64a54d24357d69d7649447ec72c1b37a3c3a1dcacd485",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    },
+    {
+      "fn": "finalize",
+      "tx": "0x0bb0d1109aad25a72afd3383c49f9f0051a5aa774847c1cddfab2c5e5079e184",
+      "lifecycle": {
+        "state": "decided",
+        "outcome": "accepted"
+      }
+    }
+  ],
+  "role_check_grantor_submit": {
+    "error": "GenLayerError('Transaction reverted: EVM tx 0xa0a36fff743804fc3b1cb964c7088d65be75757be3f15cab113948c3c137ea8a to consensus contract 0xb7278A61aa25c888815aFC32Ad3cC52fF24fE575 was reverted. FeesDistributionMissing')"
+  },
+  "stats": {
+    "programs": 1,
+    "milestones": 1,
+    "reviews": 2
+  },
+  "all": {
+    "programs": [
+      {
+        "id": 1,
+        "title": "Coastal data grant 2026",
+        "grantor": "0xb7f2f7375ce8205ff4b4460b97b81e87aca4c598",
+        "grantee": "0xe23d1cee6ad9e82bea99e5450a1c02022e322158",
+        "milestones": [
+          1
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": 1,
+        "program_id": 1,
+        "title": "Publish the tide gauge pilot",
+        "amount_units": 10000,
+        "criteria": [
+          "At least five tide gauges are installed and reporting readings",
+          "The readings are visible on a free public dashboard",
+          "The hardware design files are published under an open-source licence"
+        ],
+        "status": "finalized",
+        "revision": 2,
+        "evidence_url": "",
+        "evidence_text": "Six tide gauges remain installed in six fishing villages and all six still report water-level readings every ten minutes. The free public dashboard still shows every reading without an account. Since the last review we finished the corrosion-resistant board revision and published the complete hardware design files, including schematics, board layout and bill of materials, under the CERN Open Hardware Licence, which is an open-source hardware licence.",
+        "verdicts": [
+          "MET",
+          "MET",
+          "MET"
+        ],
+        "payout_bps": 10000,
+        "releasable_units": 10000,
+        "history": [
+          {
+            "revision": 1,
+            "verdicts": [
+              "MET",
+              "MET",
+              "UNMET"
+            ],
+            "payout_bps": 6666,
+            "evidence_url": "https://docs.genlayer.com/developers/intelligent-contracts/examples/snippets"
+          },
+          {
+            "revision": 2,
+            "verdicts": [
+              "MET",
+              "MET",
+              "MET"
+            ],
+            "payout_bps": 10000,
+            "evidence_url": ""
+          }
+        ]
+      }
+    ]
+  }
+}
